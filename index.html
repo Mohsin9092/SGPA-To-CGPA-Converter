@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+   <div class="box1"> <h3 id="instructions">  <input type="button" value="How to Use: " id="cal" onclick="use()"> <hr/>
+       <h4 style="display: none;" id="disp">
+        1️⃣ Enter SGPA for each semester (use 0 if not completed).<br/>
+        2️⃣ Enter total completed semesters.<br/>
+        3️⃣ Click "Calculate SGPA" to get CGPA & percentage.<br/>
+        <input type="button" value="Hide" id="" onclick="hide()"><br/>   </h4></h3></div>
+    <form action=""><h1 id="heading">Sgpa to Cgpa converter</h1>
+       <!-- <h4 style="color:blue;">Note: in case of few semisters select other semister as 0 and also select total semisters accordingly.</h4> -->
+        <input type="number" step="any" placeholder="enter Sem 1 SGPA" oninvalid="check()" required id="first"class="patternchk"   name="one"  pattern="[0-9]{3}" min="0" max="10" >
+        <input type="number" step="any" placeholder="enter  Sem 2 SGPA" id="sec"class="patternchk"  name="one" min="0" max="10" >
+        <input type="number" step="any" placeholder="enter Sem 3 SGPA" id="third"class="patternchk"  name="one"  min="0" max="10">
+        <input type="number" step="any" placeholder="enter Sem 4 SGPA" id="forth" class="patternchk" name="one"  min="0" max="10">
+        <input type="number" step="any" placeholder="enter Sem 5 SGPA " id="fifth" class="patternchk" name="one"  min="0" max="10">
+        <input type="number" step="any" placeholder="enter sem 6 SGPA " id="sixth"class="patternchk"  name="one"  min="0" max="10">
+        <input type="number" step="any" placeholder="enter total Sems " id="semisters" class="patternchk"  name="one" min="1" max="6">
+        <input type="number" step="any" placeholder="enter Your grading scale " id="grading"class="patternchk"  name="one"  min="9"  max="10">
+        <input type="button" value="Calculate SGPA" onclick="sgpa()" id="cal" >
+       
+    </form>
+</body>
+<script src="myscript.js"></script>
+</html>

@@ -1,0 +1,127 @@
+/* Default/mobile-first (≤600px) */
+form {
+    max-width: 95%;
+    font-family: cursive;
+    margin: auto;
+    padding: 10px;
+    background-color:rgb(221, 201, 89);
+}
+
+form input {
+    width: 100%;
+    min-height: 40px;
+    margin-bottom: 10px;
+    display: block;
+    border-radius: 5px;
+
+}
+
+ 
+#cal {
+    width: 100%; 
+     font-family: cursive;
+     font-weight: bolder;
+     color: white;
+     font-size: 20px;
+    background-color: dodgerblue;
+}
+#cal:hover {
+    width: 100%;
+  
+    background-color: rgb(112, 176, 240);
+}
+
+h1 {
+    font-size: 25px;
+}
+
+.box1 {
+    font-size: 14px;
+    width: 90%;
+    margin: auto;
+}
+
+
+/* ≥601px and ≤767px (large mobiles / small tablets) */
+@media (min-width: 601px) and (max-width: 767px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .box1 {
+        font-size: 15px;
+        width: 80%;
+    }
+
+    form input,
+    #cal {
+        width: 90%;
+        margin-left: 5%;
+    }
+}
+
+/* ≥768px and ≤991px (tablets) */
+@media (min-width: 768px) and (max-width: 991px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .box1 {
+        font-size: 16px;
+        width: 70%;
+    }
+
+    form {
+        max-width: 70%;
+    }
+
+    form input,
+    #cal {
+        width: 80%;
+        margin-left: 10%;
+    }
+}
+
+/* ≥992px and ≤1199px (small laptops/desktops) */
+@media (min-width: 992px) and (max-width: 1199px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    .box1 {
+        font-size: 17px;
+        width: 60%;
+    }
+
+    form {
+        max-width: 60%;
+    }
+
+    form input,
+    #cal {
+        width: 80%;
+        margin-left: 10%;
+    }
+}
+
+/* ≥1200px (large desktops) */
+@media (min-width: 1200px) {
+    h1 {
+        font-size: 40px;
+    }
+
+    .box1 {
+        font-size: 18px;
+        width: 50%;
+    }
+
+    form {
+        max-width: 50%;
+    }
+
+    form input,
+    #cal {
+        width: 70%;
+        margin-left: 15%;
+    }
+}
